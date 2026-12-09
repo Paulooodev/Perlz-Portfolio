@@ -16,7 +16,6 @@ import { FaSpotify, FaSoundcloud, FaApple, FaDeezer } from "react-icons/fa";
 import Image from "next/image";
 import Link from "next/link";
 
-
 const TRACKS = [
   {
     id: 1,
